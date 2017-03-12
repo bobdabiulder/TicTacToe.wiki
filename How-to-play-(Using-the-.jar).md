@@ -12,7 +12,7 @@ Alternatively, go to the place where you have the .jar, and shift+right click in
 # Mac
 
 ***
-To run this on a Mac, use the first line of code in terminal.  Make sure terminal says that you are in the right directory for the .jar, `cd` should put you there.
+To run this on a Mac, use the first line of code in terminal.  Make sure terminal says that you are in the right directory for the .jar, `cd [file path]` should put you there.
 
 # Linux
 
