@@ -9,3 +9,6 @@ This for statement cycles through each potential win condition. If the condition
    * If one of the two taken spots needed to win is unowned. 
          * If one is unowned, both of them are unowned since both spots are already equal. This prevents false positives.
 * If all of the above conditions are met, set the score at the corresponding index to the place to 10, if it will stop them, or 100 if you will win.
+
+
+_This text is based on text contained inside the AI.java class file (reformatted)_
