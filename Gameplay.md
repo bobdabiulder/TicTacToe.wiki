@@ -1,4 +1,3 @@
-## Gameplay
 Playing this is simple.  You must get three in a row.  This can be diagonally, horizontally, or vertically.  You start first, and you're X.  You must enter the number corresponding to the spot you wish to take to go there, unless the spot is already taken.  See below for general information on the game itself.
 
 
