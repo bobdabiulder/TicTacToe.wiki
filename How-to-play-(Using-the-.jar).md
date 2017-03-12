@@ -1,6 +1,6 @@
 
 #The .jar file can easily be used and run with some simple code. 
-Below are examples for different operating systems.
+_Below are examples for different operating systems._
 <br />
 <br />
 <br />
