@@ -1,6 +1,10 @@
 
-The .jar file can easily be used and run with some simple code. 
-
+#The .jar file can easily be used and run with some simple code. 
+Below are examples for different operating systems.
+<br />
+<br />
+<br />
+<br />
 # Windows
 
 ***
